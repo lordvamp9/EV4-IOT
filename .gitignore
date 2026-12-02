@@ -1,0 +1,85 @@
+# ==============================================================================
+# IoTClimaRiego (EV4-IOT) - Security-First .gitignore
+# ==============================================================================
+
+# --- Credenciales, certificados y claves privadas (NUNCA subir a Git) ---
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+*firebase-adminsdk*.json
+*serviceAccount*.json
+*service-account*.json
+google-services.json
+IoTClimaRiego/app/google-services.json
+wokwi_esp32/config.h
+gateway_raspberrypi/.env
+.env
+.env.*
+!.env.example
+!config.example.env
+!config.example.h
+!google-services.json.example
+!*.example
+!*.example.json
+esp32/*
+!esp32/README.md
+gateway/*
+!gateway/README.md
+
+# --- Paquetes portatiles, binarios y artefactos de distribucion ---
+*.apk
+*.aab
+*.zip
+*.7z
+*.rar
+runtime/
+vendor/
+.ev3-tools/
+
+# --- Documentos privados y notas locales ---
+CONTEXTO_*.md
+estado.md
+*.docx
+*.pdf
+*.pptx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- PlatformIO / ESP32 ---
+.pio/
+wokwi_esp32/.pio/
+.pioenvs/
+.piolibdeps/
+
+# --- Android / Gradle ---
+.gradle/
+IoTClimaRiego/.gradle/
+**/build/
+local.properties
+IoTClimaRiego/local.properties
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# --- IDEs y Sistema Operativo ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

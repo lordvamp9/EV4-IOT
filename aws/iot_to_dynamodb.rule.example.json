@@ -1,0 +1,13 @@
+{
+  "sql": "SELECT * FROM 'curso/tu_equipo/telemetria'",
+  "awsIotSqlVersion": "2016-03-23",
+  "ruleDisabled": false,
+  "actions": [
+    {
+      "dynamoDBv2": {
+        "putItem": { "tableName": "EV3IoT" },
+        "roleArn": "arn:aws:iam::TU_CUENTA:role/TI3042IoTToDynamoDB"
+      }
+    }
+  ]
+}
