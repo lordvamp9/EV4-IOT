@@ -64,7 +64,7 @@
 ## Interfaz móvil Android
 
 <div align="center">
-  <img src="docs/assets/interfaz_android.png" alt="Vistas de la aplicación móvil Android IoTClimaRiego" width="100%" />
+  <img src="docs/assets/interfaz_android.jpg" alt="Vistas de la aplicación móvil Android IoTClimaRiego" width="100%" />
 </div>
 
 - **Stack:** Kotlin nativo (`minSdk 24` / Android 7.0, `targetSdk 36`), Firebase Authentication y Cloud Firestore con persistencia offline.
