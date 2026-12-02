@@ -58,7 +58,6 @@
 - **Ventilación (SG90):** enciende desde `30 °C` y apaga en `28 °C` o menos.
 - **Riego lógico (Relé):** enciende en `40 % HR` o menos y apaga desde `45 % HR`.
 
-Para precauciones eléctricas detalladas, revisar [wokwi_esp32/GUIA_HARDWARE_FISICO.md](wokwi_esp32/GUIA_HARDWARE_FISICO.md).
 
 ---
 
@@ -153,7 +152,6 @@ python -m unittest discover -s gateway_raspberrypi -p "test_*.py" -v
 - **Integridad y resiliencia:** checksum SHA-256 truncado en telemetría, cola en RAM de hasta 20 muestras (~100 s) en el ESP32, caché persistente en Android y vencimiento de comandos a los 30 s (`EXPIRED`).
 - **Referencias normativas:** diseño alineado con controles de ISO/IEC 27001:2022, ISO/IEC 27002:2022 y criterios de segmentación OT de ISA/IEC 62443.
 
-Más detalles en [docs/AWS_FIREBASE_CONFIGURACION.md](docs/AWS_FIREBASE_CONFIGURACION.md) y [docs/ESQUEMA_AWS_FIRESTORE.md](docs/ESQUEMA_AWS_FIRESTORE.md).
 
 ---
 
